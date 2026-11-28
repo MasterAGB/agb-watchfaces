@@ -61,6 +61,7 @@ details p { margin: 10px 0 2px; color: var(--muted); }
 .todo { background: #5a1a1a; color: #ffd0d0; padding: 1px 6px; border-radius: 4px; }
 footer { max-width: 1080px; margin: 0 auto; padding: 30px 16px 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 footer .fine { font-size: 12.5px; opacity: .8; }
+footer .erotop { margin: 14px 0 0; line-height: 0; }
 @media (max-width: 760px) {
   .hero, .face-hero, .split { grid-template-columns: 1fr; gap: 24px; }
   .face-hero .hero-art { order: -1; }
